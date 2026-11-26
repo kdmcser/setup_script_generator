@@ -169,6 +169,17 @@
     ]
   },
   {
+    "name": "ERA三阶升级重生地图支持",
+    "desc": "支持使用三阶升级重生模组独有物体的ERA地图，暂不支持ERM脚本。",
+    "files": {
+      "Mods/era-lack-objects": "Mods/era-lack-objects"
+    },
+    "install_types": [
+      "完全安装（推荐）",
+      "精选模组"
+    ]
+  },
+  {
     "name": "新扩展-神之苏醒",
     "desc": "大名鼎鼎的WOG移植版，目前支持兵种经验、指挥官、指挥官宝物，暂不支持ERM脚本。",
     "files": {
